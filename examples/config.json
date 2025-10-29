@@ -1,0 +1,37 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "brain_db",
+    "username": "brain_user",
+    "password": "secure_password_here"
+  },
+  "api": {
+    "port": 8000,
+    "host": "0.0.0.0",
+    "cors_origins": ["http://localhost:3000", "https://brain.app"],
+    "rate_limit": {
+      "requests_per_minute": 100,
+      "burst_size": 20
+    }
+  },
+  "authentication": {
+    "jwt_secret": "your_jwt_secret_key_here",
+    "jwt_expiry": "24h",
+    "bcrypt_rounds": 12,
+    "session_timeout": 3600
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "logs/brain.log",
+    "max_size": "10MB",
+    "backup_count": 5
+  },
+  "features": {
+    "enable_registration": true,
+    "enable_password_reset": true,
+    "enable_two_factor": false,
+    "enable_api_keys": true
+  }
+}

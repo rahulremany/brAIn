@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "get bitches",
+    "description": "",
+    "due_date": null,
+    "created_at": "2025-10-19T16:02:08.198519",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Test brAIn CLI",
+    "description": "Testing the new command line interface",
+    "due_date": null,
+    "created_at": "2025-10-19T23:41:55.385675",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Work on: I need to fix the authentication bug in the login ...",
+    "description": "Based on: I need to fix the authentication bug in the login system",
+    "due_date": null,
+    "created_at": "2025-10-19T23:43:43.992404",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "Line 886: # Look for TODO, FIXME, etc....",
+    "description": "From cli.py: # Look for TODO, FIXME, etc.",
+    "due_date": null,
+    "created_at": "2025-10-19T23:43:52.933118",
+    "completed": false
+  },
+  {
+    "id": 5,
+    "title": "Line 892: if any(keyword in line_lower for keyword in ['todo...",
+    "description": "From cli.py: if any(keyword in line_lower for keyword in ['todo', 'fixme', 'hack', 'note:', 'review']):",
+    "due_date": null,
+    "created_at": "2025-10-19T23:43:52.933388",
+    "completed": false
+  }
+]
